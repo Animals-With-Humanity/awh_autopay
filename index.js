@@ -510,7 +510,7 @@ async function ensureFundraiserDoc(campaign) {
 }
 
 function formatFundraiser(campaign, data) {
-  const goalPaise = campaign.goalPaise;
+  const goalPaise = Number(data?.goalPaise || campaign.goalPaise || 0);
   const raisedPaise = Number(data?.raisedPaise || 0);
   const remainingPaise = Math.max(0, goalPaise - raisedPaise);
   const percent = goalPaise > 0 ? Math.min(100, Math.round((raisedPaise / goalPaise) * 1000) / 10) : 0;
