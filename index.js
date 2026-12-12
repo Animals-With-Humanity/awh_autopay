@@ -2607,7 +2607,7 @@ app.post("/ofu/admin/help/:id/update", requireOfuAdmin, async (req, res) => {
 
 app.post("/ofu/admin/help/:id/delete", requireOfuAdmin, (req, res) => deleteOfuRecord(req, res, OFU_HELP, []));
 
-require("./catalog").mount(app, { db, FieldValue, log });
+// require("./catalog").mount(app, { db, FieldValue, log });
 
 /* ── Start server ──────────────────────────────────────────────────── */
 app.listen(PORT, () => {
